@@ -11,6 +11,7 @@ And here's the reminder of how to create one from the command line
 	cmall = commit -am
 	current = rev-parse --abbrev-ref HEAD 
 	pup = !CURRENT=$(git current) && git push -u origin $CURRENT
+        prumote = remote prune origin
 ```
 
 * **co** - just a lazy checkout (clearly)
@@ -18,3 +19,4 @@ And here's the reminder of how to create one from the command line
 * **cmall** - commits all staged files with message you should provide
 * **current** - gets the current branch name
 * **pup** - pushes your current branch and creates an upstream one if it doesn't exist
+* **prumote** - prunes local references of deleted remote branches 
